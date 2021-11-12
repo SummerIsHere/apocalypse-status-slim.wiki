@@ -1,5 +1,4 @@
-Welcome to the apocalypse-status wiki! Here is an info dump soon to be organized.
-
+Welcome to the apocalypse-status-slim wiki!
 
 ## Measures
 ### Climate Change
@@ -37,10 +36,6 @@ Deviations are measured compared to the 1960-1991 average. The median deviation 
 
 #### Energy and food production
 Basically, if there is a sustained downward trend in the per capita stats, that is bad news. That means less energy and food available to sustain people's lives.
-
-## Notes
-
-In the wsu downloaded primary tables, Location is derived from the first line of the downloaded file and Station Name is derived from the station list, the same place as the input station id.
 
 
 ## References
