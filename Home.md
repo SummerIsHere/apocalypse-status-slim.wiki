@@ -41,7 +41,7 @@ Basically, if there is a sustained downward trend in the per capita stats, that 
 ## References
 1. https://blogs.scientificamerican.com/news-blog/is-350-the-right-number-to-stop-cli-2009-05-04/
 2. https://scripps.ucsd.edu/programs/keelingcurve/2013/12/03/what-does-400-ppm-look-like/
-3. http://unfccc.int/resource/docs/2015/cop21/eng/l09r01.pdf
+3. https://unfccc.int/resource/docs/2015/cop21/eng/l09r01.pdf
 4. http://documents.worldbank.org/curated/en/865571468149107611/pdf/NonAsciiFileName0.pdf
 5. https://en.wikipedia.org/wiki/Paleoclimatology#/media/File:All_palaeotemps.png
 6. https://en.wikipedia.org/wiki/Eocene#Flora
@@ -54,11 +54,11 @@ B. US Energy Information Administration (EIA) [Open Data](https://www.eia.gov/op
 
 C. World Bank [API](https://datahelpdesk.worldbank.org/knowledgebase/articles/889386-developer-information-overview)
 
-D. Washington State University (WSU) [AgWeatherNet](http://weather.wsu.edu/)
+D. Washington State University (WSU) [AgWeatherNet](https://weather.wsu.edu/)
 
 E. NOAA Earth System Research Laboratory (ESRL) [GMD](https://www.esrl.noaa.gov/gmd/ccgg/trends/data.html)
 
-F. UK Met Office Hadley Centre [HadCRUT4 Dataset](http://www.metoffice.gov.uk/hadobs/hadcrut4/)
+F. UK Met Office Hadley Centre [HadCRUT4 Dataset](https://www.metoffice.gov.uk/hadobs/hadcrut4/)
 
 G. US Department of Agriculture, Foreign Agricultural Service (USDA FAS) [PS&D Trade Data](https://apps.fas.usda.gov/psdonline/app/index.html#/app/downloads)
 
@@ -66,7 +66,7 @@ H. US Environmental Protection Agency [Composite of 3 ice cores and 7 stations](
 
 I. US NOAA Climate Divisional Database [nCLIMDIV](ftp://ftp.ncdc.noaa.gov/pub/data/cirs/climdiv/) via [https://data.nodc.noaa.gov/cgi-bin/iso?id=gov.noaa.ncdc:C00005](https://data.nodc.noaa.gov/cgi-bin/iso?id=gov.noaa.ncdc:C00005)
 
-J. USDA Snow Telemetry (SNOTEL) [SWE History](https://wcc.sc.egov.usda.gov/nwcc/rgrpt?report=swe_hist) via [https://www.wcc.nrcs.usda.gov/snow/](https://www.wcc.nrcs.usda.gov/snow/)
+J. USDA Snow Telemetry (SNOTEL) [SWE History](https://wcc.sc.egov.usda.gov/nwcc/rgrpt?report=swe_hist) via [https://www.nrcs.usda.gov/wps/portal/wcc/home/aboutUs/monitoringPrograms/automatedSnowMonitoring/](https://www.nrcs.usda.gov/wps/portal/wcc/home/aboutUs/monitoringPrograms/automatedSnowMonitoring/)
 
 K. United States Geological Survey, National Water Information System (USGS NWIS) [Monthly Statistics](https://waterdata.usgs.gov/nwis/monthly/?referred_module=sw) via [https://waterdata.usgs.gov/nwis/](https://waterdata.usgs.gov/nwis/)
 
